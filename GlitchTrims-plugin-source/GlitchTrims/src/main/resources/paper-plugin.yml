@@ -1,0 +1,7 @@
+name: GlitchTrims
+version: '${version}'
+main: dev.glitchmace.trims.GlitchTrimsPlugin
+bootstrapper: dev.glitchmace.trims.GlitchTrimsBootstrap
+description: Glitch armor trims with unique abilities
+authors: [GlitchMace]
+api-version: '26.3'

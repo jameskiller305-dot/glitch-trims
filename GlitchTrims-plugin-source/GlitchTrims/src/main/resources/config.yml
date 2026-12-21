@@ -1,0 +1,44 @@
+# GlitchTrims configuration. Use /glitchtrim reload after editing.
+# Note: the smithing-template tooltip text is static and does not show these numbers.
+
+# How many worn armor pieces must carry the SAME glitch trim for its ability to work.
+# 4 = full set, 1 = any single piece.
+required-pieces: 4
+
+# Show a short action-bar message when an ability fires.
+action-bar-messages: true
+
+reality-desync:
+  interval-seconds: 10
+  chance-percent: 15
+  invisibility-seconds: 2
+  speed-seconds: 3
+  speed-amplifier: 1            # 0 = level I, 1 = level II
+  drawback-chance-percent: 5    # rolled on every interval, independently of the ability
+  drawback-slowness-seconds: 2
+  drawback-slowness-amplifier: 1
+
+corrupted-code:
+  interval-seconds: 15
+  chance-percent: 20
+  radius: 8
+  affect-players: true          # also hit other players, not just hostile mobs
+  duration-seconds: 4
+  weakness-amplifier: 1         # Weakness II on enemies
+  slowness-amplifier: 0         # Slowness I on enemies
+  drawback-weakness-seconds: 2  # applied to you whenever it fires
+  drawback-weakness-amplifier: 0
+
+error-404:
+  chance-percent: 15            # rolled whenever you take damage
+  max-distance: 5
+  cooldown-seconds: 20
+  nausea-seconds: 3
+
+system-overload:
+  interval-seconds: 30
+  duration-seconds: 5
+  strength-amplifier: 1         # Strength II
+  resistance-amplifier: 0       # Resistance I
+  drawback-slowness-seconds: 4  # applied after the buff ends
+  drawback-slowness-amplifier: 1
